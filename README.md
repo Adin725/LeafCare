@@ -1,4 +1,4 @@
-# 🌿 AgriConnect — Deteksi & Solusi Penyakit Daun Cabai
+# 🌿 AgriConnect: Deteksi & Solusi Penyakit Daun Cabai
 
 Sistem pakar diagnostik penyakit daun tanaman cabai (*Capsicum annuum L.*) berbasis **Deep Learning MobileNetV2 Transfer Learning**, **Explainable AI (Grad-CAM)**, serta **Guardrail Validasi Non-Daun (Out-of-Distribution Filter)** dengan antarmuka modern terinspirasi desain pertanian presisi **AgriConnect**.
 
